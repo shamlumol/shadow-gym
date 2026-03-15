@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/shadow-gym-model/static/css/main.9860d714.css",
+    "main.js": "/shadow-gym-model/static/js/main.0e27fde4.js",
+    "index.html": "/shadow-gym-model/index.html",
+    "main.9860d714.css.map": "/shadow-gym-model/static/css/main.9860d714.css.map",
+    "main.0e27fde4.js.map": "/shadow-gym-model/static/js/main.0e27fde4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9860d714.css",
+    "static/js/main.0e27fde4.js"
+  ]
+}
